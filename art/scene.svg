@@ -1,0 +1,281 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <!-- palette -->
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6E7C4"/>
+      <stop offset="1" stop-color="#EBD3A4"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#B9814F"/>
+      <stop offset="1" stop-color="#9C673B"/>
+    </linearGradient>
+    <radialGradient id="fur" cx="0.4" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#F5BE68"/>
+      <stop offset="0.6" stop-color="#E29C45"/>
+      <stop offset="1" stop-color="#C47A2A"/>
+    </radialGradient>
+    <radialGradient id="furHead" cx="0.45" cy="0.3" r="0.75">
+      <stop offset="0" stop-color="#F7C676"/>
+      <stop offset="0.7" stop-color="#E39F48"/>
+      <stop offset="1" stop-color="#C97F2E"/>
+    </radialGradient>
+    <linearGradient id="ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D08835"/>
+      <stop offset="1" stop-color="#A9631F"/>
+    </linearGradient>
+    <linearGradient id="sofa" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3A9097"/>
+      <stop offset="1" stop-color="#256A71"/>
+    </linearGradient>
+    <linearGradient id="cush" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#46A0A6"/>
+      <stop offset="1" stop-color="#2B7479"/>
+    </linearGradient>
+
+    <!-- fluff puffs: outline pass + fill pass gives one clean silhouette -->
+    <g id="puffA">
+      <g fill="#FFFFFF" stroke="#4A3426" stroke-width="5">
+        <circle cx="0" cy="0" r="22"/><circle cx="24" cy="-6" r="18"/><circle cx="-22" cy="4" r="16"/>
+        <circle cx="8" cy="14" r="16"/><circle cx="-8" cy="-16" r="14"/>
+      </g>
+      <g fill="#FFFFFF">
+        <circle cx="0" cy="0" r="22"/><circle cx="24" cy="-6" r="18"/><circle cx="-22" cy="4" r="16"/>
+        <circle cx="8" cy="14" r="16"/><circle cx="-8" cy="-16" r="14"/>
+      </g>
+      <g fill="#D9DEEB">
+        <circle cx="4" cy="12" r="11"/><circle cx="22" cy="2" r="10"/><circle cx="-18" cy="9" r="8"/>
+      </g>
+      <path d="M-10 -6 q6 -6 12 0 M10 -12 q5 -4 10 1" fill="none" stroke="#B8BFD2" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <g id="puffB">
+      <g fill="#FFFFFF" stroke="#4A3426" stroke-width="5">
+        <circle cx="0" cy="0" r="18"/><circle cx="-18" cy="-4" r="13"/><circle cx="16" cy="4" r="14"/><circle cx="2" cy="-14" r="11"/>
+      </g>
+      <g fill="#FFFFFF">
+        <circle cx="0" cy="0" r="18"/><circle cx="-18" cy="-4" r="13"/><circle cx="16" cy="4" r="14"/><circle cx="2" cy="-14" r="11"/>
+      </g>
+      <g fill="#D9DEEB"><circle cx="2" cy="8" r="9"/><circle cx="16" cy="8" r="8"/></g>
+    </g>
+    <g id="puffC">
+      <g fill="#FFFFFF" stroke="#4A3426" stroke-width="4">
+        <circle cx="0" cy="0" r="10"/><circle cx="10" cy="-3" r="8"/><circle cx="-9" cy="2" r="7"/>
+      </g>
+      <g fill="#FFFFFF"><circle cx="0" cy="0" r="10"/><circle cx="10" cy="-3" r="8"/><circle cx="-9" cy="2" r="7"/></g>
+    </g>
+    <clipPath id="eyeL"><ellipse cx="463" cy="286" rx="23" ry="18"/></clipPath>
+    <clipPath id="eyeR"><ellipse cx="561" cy="286" rx="23" ry="18"/></clipPath>
+    <clipPath id="pic"><rect x="24" y="24" width="976" height="844"/></clipPath>
+  </defs>
+
+  <!-- paper -->
+  <rect width="1024" height="1024" fill="#FBF6EA"/>
+
+  <g clip-path="url(#pic)">
+    <!-- wall with stripes -->
+    <rect x="0" y="0" width="1024" height="640" fill="url(#wall)"/>
+    <g fill="#E9D3A6" opacity="0.7">
+      <rect x="40" y="0" width="22" height="640"/><rect x="130" y="0" width="22" height="640"/>
+      <rect x="220" y="0" width="22" height="640"/><rect x="310" y="0" width="22" height="640"/>
+      <rect x="400" y="0" width="22" height="640"/><rect x="490" y="0" width="22" height="640"/>
+      <rect x="580" y="0" width="22" height="640"/><rect x="670" y="0" width="22" height="640"/>
+      <rect x="760" y="0" width="22" height="640"/><rect x="850" y="0" width="22" height="640"/>
+      <rect x="940" y="0" width="22" height="640"/>
+    </g>
+    <!-- skirting + floor -->
+    <rect x="0" y="618" width="1024" height="26" fill="#F3EBDC" stroke="#4A3426" stroke-width="5"/>
+    <rect x="0" y="644" width="1024" height="240" fill="url(#floor)"/>
+    <g stroke="#7E5230" stroke-width="3" opacity="0.6">
+      <line x1="0" y1="700" x2="1024" y2="700"/><line x1="0" y1="770" x2="1024" y2="770"/><line x1="0" y1="845" x2="1024" y2="845"/>
+      <line x1="180" y1="644" x2="180" y2="700"/><line x1="610" y1="644" x2="610" y2="700"/><line x1="380" y1="700" x2="380" y2="770"/>
+      <line x1="860" y1="700" x2="860" y2="770"/><line x1="120" y1="770" x2="120" y2="845"/><line x1="930" y1="770" x2="930" y2="845"/>
+    </g>
+
+    <!-- sampler on the wall -->
+    <g transform="rotate(-3 245 170)">
+      <rect x="150" y="96" width="190" height="150" rx="6" fill="#8A5530" stroke="#4A3426" stroke-width="6"/>
+      <rect x="166" y="112" width="158" height="118" fill="#FFF8E6" stroke="#4A3426" stroke-width="3"/>
+      <text x="245" y="150" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="22" fill="#C2402F">BLESS</text>
+      <text x="245" y="178" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="22" fill="#C2402F">THIS</text>
+      <text x="245" y="206" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="22" fill="#C2402F">SOFA</text>
+      <path d="M180 124 h130 M180 218 h130" stroke="#2F7F86" stroke-width="3" stroke-dasharray="6 5"/>
+    </g>
+    <!-- window -->
+    <g>
+      <rect x="700" y="70" width="200" height="220" rx="8" fill="#BFE3EE" stroke="#4A3426" stroke-width="6"/>
+      <path d="M800 70 V290 M700 180 H900" stroke="#4A3426" stroke-width="6"/>
+      <path d="M712 84 l40 0 l-30 60 z" fill="#FFFFFF" opacity="0.5"/>
+      <path d="M684 60 C720 120, 712 220, 690 300 L668 300 L668 60 Z" fill="#C2402F" stroke="#4A3426" stroke-width="5"/>
+      <path d="M916 60 C880 120, 888 220, 910 300 L932 300 L932 60 Z" fill="#C2402F" stroke="#4A3426" stroke-width="5"/>
+      <rect x="656" y="50" width="288" height="16" rx="8" fill="#7A4A28" stroke="#4A3426" stroke-width="4"/>
+    </g>
+
+    <!-- SOFA -->
+    <g stroke="#4A3426" stroke-width="6" stroke-linejoin="round">
+      <!-- back -->
+      <path d="M150 560 L150 380 C150 340, 180 325, 220 325 L804 325 C844 325, 874 340, 874 380 L874 560 Z" fill="url(#sofa)"/>
+      <!-- back cushions -->
+      <path d="M190 520 L190 375 C190 355, 205 348, 225 348 L495 348 C510 348, 512 360, 512 375 L512 520 Z" fill="url(#cush)"/>
+      <path d="M512 520 L512 375 C512 360, 514 348, 529 348 L799 348 C819 348, 834 355, 834 375 L834 520 Z" fill="url(#cush)"/>
+      <!-- seat deck (left cushion missing: exposed deck) -->
+      <rect x="170" y="520" width="684" height="100" fill="#1E555B"/>
+      <path d="M180 545 h320" stroke="#173F44" stroke-width="4"/>
+      <!-- right seat cushion intact -->
+      <path d="M512 520 L840 520 C852 520, 858 530, 858 545 L858 590 C858 600, 850 606, 840 606 L512 606 Z" fill="url(#cush)"/>
+      <!-- base -->
+      <rect x="140" y="600" width="744" height="44" rx="10" fill="#21606A"/>
+      <!-- arms -->
+      <path d="M96 640 L96 470 C96 430, 120 412, 150 412 C182 412, 204 430, 204 470 L204 640 Z" fill="url(#sofa)"/>
+      <path d="M820 640 L820 470 C820 430, 842 412, 874 412 C904 412, 928 430, 928 470 L928 640 Z" fill="url(#sofa)"/>
+      <!-- legs -->
+      <rect x="118" y="640" width="26" height="26" fill="#5A3417"/><rect x="880" y="640" width="26" height="26" fill="#5A3417"/>
+    </g>
+    <!-- arm highlights -->
+    <path d="M116 470 C116 445, 130 432, 150 430" fill="none" stroke="#7CC3C7" stroke-width="6" stroke-linecap="round"/>
+    <path d="M840 470 C840 445, 854 432, 874 430" fill="none" stroke="#7CC3C7" stroke-width="6" stroke-linecap="round"/>
+    <!-- fluff left in the empty seat -->
+    <use href="#puffB" transform="translate(260 548) scale(0.9)"/>
+    <use href="#puffC" transform="translate(330 560)"/>
+    <use href="#puffC" transform="translate(222 598) scale(0.8)"/>
+    <!-- trail of fluff down to the floor -->
+    <use href="#puffC" transform="translate(240 650) scale(0.9)"/>
+    <use href="#puffB" transform="translate(196 700) scale(0.8)"/>
+    <use href="#puffC" transform="translate(270 720)"/>
+
+    <!-- shadow under cushion -->
+    <ellipse cx="520" cy="852" rx="300" ry="30" fill="#6E4524" opacity="0.45"/>
+
+    <!-- the gutted cushion on the floor -->
+    <g stroke="#4A3426" stroke-width="6" stroke-linejoin="round">
+      <path d="M270 790 C268 760, 290 748, 330 746 L700 742 C742 742, 768 754, 770 786 L772 826 C772 850, 750 860, 712 860 L320 862 C286 862, 268 850, 268 828 Z" fill="url(#cush)"/>
+      <!-- top surface line -->
+      <path d="M280 772 C380 760, 660 756, 760 772" fill="none" stroke="#2B7479" stroke-width="4"/>
+      <!-- piping -->
+      <path d="M272 800 C400 812, 640 812, 770 800" fill="none" stroke="#C2402F" stroke-width="7"/>
+      <!-- burst seam: jagged tear -->
+      <path d="M560 806 L578 796 L590 812 L608 798 L620 816 L640 800 L652 818 L672 806 L690 822 L700 806 L690 840 L668 834 L650 850 L630 836 L612 852 L594 838 L572 850 L560 830 Z" fill="#163E42"/>
+    </g>
+
+    <!-- fluff erupting from the seam -->
+    <use href="#puffA" transform="translate(640 832) scale(1.3)"/>
+    <use href="#puffA" transform="translate(720 850) scale(1.1)"/>
+    <use href="#puffB" transform="translate(600 862) scale(1.2)"/>
+    <use href="#puffA" transform="translate(790 820) scale(0.9)"/>
+
+    <!-- drifts on the floor -->
+    <use href="#puffA" transform="translate(110 790) scale(1.2)"/>
+    <use href="#puffB" transform="translate(190 850) scale(1.1)"/>
+    <use href="#puffA" transform="translate(880 770) scale(1.2)"/>
+    <use href="#puffB" transform="translate(950 840) scale(1.1)"/>
+    <use href="#puffC" transform="translate(850 860) scale(1.2)"/>
+    <use href="#puffC" transform="translate(70 700) scale(1.1)"/>
+    <use href="#puffC" transform="translate(960 700) scale(1.0)"/>
+    <use href="#puffB" transform="translate(410 870) scale(1.0)"/>
+
+    <!-- ===================== THE DOG ===================== -->
+    <g stroke="#4A2A12" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+      <!-- tail sweeping over the cushion -->
+      <path d="M630 780 C700 790, 760 770, 800 725 C815 708, 842 716, 836 742 C822 800, 730 826, 630 816 Z" fill="url(#fur)"/>
+      <path d="M800 732 l10 -12 M818 728 l14 -8 M826 748 l14 -4" fill="none" stroke-width="4"/>
+
+      <!-- haunches -->
+      <path d="M402 640 C350 650, 318 720, 330 780 C340 820, 390 832, 440 818 Z" fill="url(#fur)"/>
+      <path d="M622 640 C674 650, 706 720, 694 780 C684 820, 634 832, 584 818 Z" fill="url(#fur)"/>
+
+      <!-- torso -->
+      <path d="M420 410 C388 480, 372 560, 380 650 C384 720, 404 780, 432 812 L592 812 C620 780, 640 720, 644 650 C652 560, 636 480, 604 410 Z" fill="url(#fur)"/>
+    </g>
+    <!-- torso shading -->
+    <path d="M590 470 C620 540, 628 640, 600 760 C625 700, 636 600, 612 480 Z" fill="#B96F24" opacity="0.5"/>
+    <path d="M434 470 C404 540, 396 640, 424 760 C399 700, 388 600, 412 480 Z" fill="#B96F24" opacity="0.4"/>
+    <!-- chest bib -->
+    <path d="M444 428 C468 470, 474 508, 462 548 L480 532 L486 574 L500 546 L512 590 L524 546 L538 574 L544 532 L562 548 C550 508, 556 470, 580 428 Z" fill="#F8D795" stroke="#4A2A12" stroke-width="0"/>
+    <path d="M462 548 L480 532 L486 574 L500 546 L512 590 L524 546 L538 574 L544 532 L562 548" fill="none" stroke="#C98A3A" stroke-width="3" stroke-linejoin="round"/>
+
+    <!-- front legs -->
+    <g stroke="#4A2A12" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M450 600 C446 680, 444 740, 448 800 L500 800 C500 740, 498 680, 494 600 Z" fill="url(#fur)" stroke="none"/>
+      <path d="M574 600 C578 680, 580 740, 576 800 L524 800 C524 740, 526 680, 530 600 Z" fill="url(#fur)" stroke="none"/>
+      <path d="M450 620 C446 690, 444 740, 448 795" fill="none"/>
+      <path d="M494 640 C498 700, 500 750, 500 795" fill="none"/>
+      <path d="M574 620 C578 690, 580 740, 576 795" fill="none"/>
+      <path d="M530 640 C526 700, 524 750, 524 795" fill="none"/>
+      <!-- paws -->
+      <path d="M440 806 C438 786, 456 778, 474 778 C494 778, 510 786, 508 806 C506 820, 442 822, 440 806 Z" fill="#F2C47A"/>
+      <path d="M516 806 C514 786, 530 778, 550 778 C568 778, 586 786, 584 806 C582 822, 518 822, 516 806 Z" fill="#F2C47A"/>
+      <path d="M462 796 v14 M484 796 v14 M538 796 v14 M560 796 v14" stroke-width="4" fill="none"/>
+    </g>
+
+    <!-- ears (behind head edges) -->
+    <g stroke="#4A2A12" stroke-width="6" stroke-linejoin="round">
+      <path d="M430 236 C380 236, 348 290, 350 362 C352 424, 378 460, 404 450 C428 440, 434 398, 440 352 C446 306, 452 266, 430 236 Z" fill="url(#ear)"/>
+      <path d="M594 236 C644 236, 676 290, 674 362 C672 424, 646 460, 620 450 C596 440, 590 398, 584 352 C578 306, 572 266, 594 236 Z" fill="url(#ear)"/>
+    </g>
+
+    <!-- head -->
+    <path d="M400 320 C395 235, 450 186, 512 186 C574 186, 629 235, 624 320 C622 392, 580 440, 512 446 C444 440, 402 392, 400 320 Z" fill="url(#furHead)" stroke="#4A2A12" stroke-width="6"/>
+    <!-- ear overlaps over head top -->
+    <path d="M430 236 C452 266, 446 306, 440 352 C438 370, 436 386, 432 400" fill="none" stroke="#4A2A12" stroke-width="5"/>
+    <path d="M594 236 C572 266, 578 306, 584 352 C586 370, 588 386, 592 400" fill="none" stroke="#4A2A12" stroke-width="5"/>
+    <!-- head tuft -->
+    <path d="M490 192 C496 176, 506 172, 512 186 C518 170, 532 172, 536 190" fill="url(#furHead)" stroke="#4A2A12" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- muzzle -->
+    <path d="M450 366 C446 326, 478 306, 512 306 C546 306, 578 326, 574 366 C572 412, 546 436, 512 436 C478 436, 452 412, 450 366 Z" fill="#F8D795" stroke="#4A2A12" stroke-width="5"/>
+    <!-- cheek blush -->
+    <ellipse cx="430" cy="352" rx="18" ry="10" fill="#E8836A" opacity="0.45"/>
+    <ellipse cx="594" cy="352" rx="18" ry="10" fill="#E8836A" opacity="0.45"/>
+
+    <!-- eyes: half-lidded side-eye -->
+    <g>
+      <ellipse cx="463" cy="286" rx="23" ry="18" fill="#FFFFFF"/>
+      <g clip-path="url(#eyeL)">
+        <circle cx="474" cy="283" r="13" fill="#3A2214"/>
+        <circle cx="478" cy="278" r="4" fill="#FFFFFF"/>
+        <path d="M430 250 L500 250 L500 282 C480 276, 450 278, 430 284 Z" fill="#E7A24C"/>
+      </g>
+      <ellipse cx="463" cy="286" rx="23" ry="18" fill="none" stroke="#4A2A12" stroke-width="5"/>
+      <path d="M438 284 C452 277, 476 276, 490 281" fill="none" stroke="#4A2A12" stroke-width="6" stroke-linecap="round"/>
+
+      <ellipse cx="561" cy="286" rx="23" ry="18" fill="#FFFFFF"/>
+      <g clip-path="url(#eyeR)">
+        <circle cx="574" cy="283" r="13" fill="#3A2214"/>
+        <circle cx="578" cy="278" r="4" fill="#FFFFFF"/>
+        <path d="M528 250 L600 250 L600 284 C580 276, 550 276, 528 282 Z" fill="#E7A24C"/>
+      </g>
+      <ellipse cx="561" cy="286" rx="23" ry="18" fill="none" stroke="#4A2A12" stroke-width="5"/>
+      <path d="M534 281 C548 276, 572 277, 586 284" fill="none" stroke="#4A2A12" stroke-width="6" stroke-linecap="round"/>
+      <!-- eyebrows: one cocked -->
+      <path d="M444 250 C454 242, 472 242, 482 250" fill="none" stroke="#9B5A1E" stroke-width="7" stroke-linecap="round"/>
+      <path d="M542 238 C552 228, 572 228, 582 240" fill="none" stroke="#9B5A1E" stroke-width="7" stroke-linecap="round"/>
+    </g>
+
+    <!-- nose -->
+    <path d="M490 330 C490 316, 534 316, 534 330 C534 346, 520 356, 512 356 C504 356, 490 346, 490 330 Z" fill="#2A1A14" stroke="#4A2A12" stroke-width="3"/>
+    <ellipse cx="502" cy="325" rx="7" ry="4" fill="#FFFFFF" opacity="0.6"/>
+    <!-- smug smirk -->
+    <path d="M512 356 L512 376" stroke="#4A2A12" stroke-width="5" stroke-linecap="round"/>
+    <path d="M480 378 C494 392, 506 390, 512 376 C520 392, 542 392, 560 366" fill="none" stroke="#4A2A12" stroke-width="5" stroke-linecap="round"/>
+    <path d="M556 360 C562 362, 566 368, 564 374" fill="none" stroke="#4A2A12" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- evidence: fluff on the head, ear and stuck to the lip -->
+    <use href="#puffB" transform="translate(530 196) scale(0.85)"/>
+    <use href="#puffC" transform="translate(372 410) scale(1.0)"/>
+    <use href="#puffC" transform="translate(566 388) scale(1.15)"/>
+    <use href="#puffC" transform="translate(480 470) scale(0.9)"/>
+
+    <!-- floating fluff in the air -->
+    <use href="#puffC" transform="translate(380 140) scale(0.9)"/>
+    <use href="#puffC" transform="translate(640 120) scale(0.8)"/>
+    <use href="#puffB" transform="translate(320 300) scale(0.7)"/>
+    <use href="#puffC" transform="translate(700 400) scale(1.0)"/>
+    <use href="#puffC" transform="translate(110 360) scale(0.8)"/>
+    <use href="#puffC" transform="translate(960 440) scale(0.8)"/>
+  </g>
+
+  <!-- frame -->
+  <rect x="24" y="24" width="976" height="844" fill="none" stroke="#2B1D14" stroke-width="6"/>
+
+  <!-- caption -->
+  <text x="512" y="938" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="40" fill="#2B1D14">“Honestly? It was like this when I got here.”</text>
+  <text x="512" y="988" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="3" fill="#7A6A5A">THE DEFENDANT, MOMENTS LATER</text>
+</svg>
